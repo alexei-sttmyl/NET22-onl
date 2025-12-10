@@ -6,3 +6,17 @@
 /GitLesson1/bin/Debug
 /GitLesson1/.vs/GitLesson1
 /.vs/2/v17
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+*.db
+*.idx
+*.pdb
+*.exe
+*.dll
+*.json
+!*.csproj
+!*.sln
