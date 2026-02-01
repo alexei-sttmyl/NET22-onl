@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "lesson10_HW/1.0.0": {
+        "dependencies": {
+          "lesson10HWlib": "1.0.0"
+        },
+        "runtime": {
+          "lesson10_HW.dll": {}
+        }
+      },
+      "lesson10HWlib/1.0.0": {
+        "runtime": {
+          "lesson10HWlib.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "lesson10_HW/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "lesson10HWlib/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
