@@ -1,0 +1,11 @@
+D:\repos\TeachMeSkills\lesson10HWlib\bin\Debug\net8.0\lesson10HWlib.deps.json
+D:\repos\TeachMeSkills\lesson10HWlib\bin\Debug\net8.0\lesson10HWlib.dll
+D:\repos\TeachMeSkills\lesson10HWlib\bin\Debug\net8.0\lesson10HWlib.pdb
+D:\repos\TeachMeSkills\lesson10HWlib\obj\Debug\net8.0\lesson10HWlib.GeneratedMSBuildEditorConfig.editorconfig
+D:\repos\TeachMeSkills\lesson10HWlib\obj\Debug\net8.0\lesson10HWlib.AssemblyInfoInputs.cache
+D:\repos\TeachMeSkills\lesson10HWlib\obj\Debug\net8.0\lesson10HWlib.AssemblyInfo.cs
+D:\repos\TeachMeSkills\lesson10HWlib\obj\Debug\net8.0\lesson10HWlib.csproj.CoreCompileInputs.cache
+D:\repos\TeachMeSkills\lesson10HWlib\obj\Debug\net8.0\lesson10HWlib.dll
+D:\repos\TeachMeSkills\lesson10HWlib\obj\Debug\net8.0\refint\lesson10HWlib.dll
+D:\repos\TeachMeSkills\lesson10HWlib\obj\Debug\net8.0\lesson10HWlib.pdb
+D:\repos\TeachMeSkills\lesson10HWlib\obj\Debug\net8.0\ref\lesson10HWlib.dll
