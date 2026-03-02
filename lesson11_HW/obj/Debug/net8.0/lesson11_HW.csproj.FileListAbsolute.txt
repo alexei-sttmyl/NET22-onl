@@ -1,0 +1,14 @@
+D:\repos\TeachMeSkills\lesson11_HW\bin\Debug\net8.0\lesson11_HW.exe
+D:\repos\TeachMeSkills\lesson11_HW\bin\Debug\net8.0\lesson11_HW.deps.json
+D:\repos\TeachMeSkills\lesson11_HW\bin\Debug\net8.0\lesson11_HW.runtimeconfig.json
+D:\repos\TeachMeSkills\lesson11_HW\bin\Debug\net8.0\lesson11_HW.dll
+D:\repos\TeachMeSkills\lesson11_HW\bin\Debug\net8.0\lesson11_HW.pdb
+D:\repos\TeachMeSkills\lesson11_HW\obj\Debug\net8.0\lesson11_HW.GeneratedMSBuildEditorConfig.editorconfig
+D:\repos\TeachMeSkills\lesson11_HW\obj\Debug\net8.0\lesson11_HW.AssemblyInfoInputs.cache
+D:\repos\TeachMeSkills\lesson11_HW\obj\Debug\net8.0\lesson11_HW.AssemblyInfo.cs
+D:\repos\TeachMeSkills\lesson11_HW\obj\Debug\net8.0\lesson11_HW.csproj.CoreCompileInputs.cache
+D:\repos\TeachMeSkills\lesson11_HW\obj\Debug\net8.0\lesson11_HW.dll
+D:\repos\TeachMeSkills\lesson11_HW\obj\Debug\net8.0\refint\lesson11_HW.dll
+D:\repos\TeachMeSkills\lesson11_HW\obj\Debug\net8.0\lesson11_HW.pdb
+D:\repos\TeachMeSkills\lesson11_HW\obj\Debug\net8.0\lesson11_HW.genruntimeconfig.cache
+D:\repos\TeachMeSkills\lesson11_HW\obj\Debug\net8.0\ref\lesson11_HW.dll
