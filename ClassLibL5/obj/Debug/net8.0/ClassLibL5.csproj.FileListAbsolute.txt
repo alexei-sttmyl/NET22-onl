@@ -1,0 +1,11 @@
+D:\repos\TeachMeSkills\ClassLibL5\bin\Debug\net8.0\ClassLibL5.deps.json
+D:\repos\TeachMeSkills\ClassLibL5\bin\Debug\net8.0\ClassLibL5.dll
+D:\repos\TeachMeSkills\ClassLibL5\bin\Debug\net8.0\ClassLibL5.pdb
+D:\repos\TeachMeSkills\ClassLibL5\obj\Debug\net8.0\ClassLibL5.GeneratedMSBuildEditorConfig.editorconfig
+D:\repos\TeachMeSkills\ClassLibL5\obj\Debug\net8.0\ClassLibL5.AssemblyInfoInputs.cache
+D:\repos\TeachMeSkills\ClassLibL5\obj\Debug\net8.0\ClassLibL5.AssemblyInfo.cs
+D:\repos\TeachMeSkills\ClassLibL5\obj\Debug\net8.0\ClassLibL5.csproj.CoreCompileInputs.cache
+D:\repos\TeachMeSkills\ClassLibL5\obj\Debug\net8.0\ClassLibL5.dll
+D:\repos\TeachMeSkills\ClassLibL5\obj\Debug\net8.0\refint\ClassLibL5.dll
+D:\repos\TeachMeSkills\ClassLibL5\obj\Debug\net8.0\ClassLibL5.pdb
+D:\repos\TeachMeSkills\ClassLibL5\obj\Debug\net8.0\ref\ClassLibL5.dll
